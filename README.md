@@ -1,6 +1,7 @@
 
 Applied AI Solutions for Business and Technology<br>
 Saiprashanth Reddy Konatham<br>
+
 Portfolio Overview<br>
 This portfolio presents a collection of hands-on machine learning projects completed as part of the Applied AI for Business and Technology course. The projects explore different machine learning techniques and demonstrate their application in data analysis, prediction, classification, and natural language processing.
 
@@ -24,7 +25,7 @@ Technical Skills Developed<br>
 .Data visualization
 .Google Colab and GitHub
 
-.Generative AI Statement<br>
+Generative AI Statement<br>
 Generative Artificial Intelligence tools were used as supplementary learning and development resources throughout these projects. They assisted with understanding complex machine learning concepts, exploring Python code, troubleshooting errors, improving code readability, and interpreting technical results. The tools also supported the development of project documentation and explanations. However, AI was used as an aid rather than a replacement for personal learning, critical thinking, and engagement with the practical exercises. The projects were reviewed and refined to support understanding of the concepts and techniques applied.
 
 Projects Completed in This Course<br>
